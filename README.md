@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 Mission 10 – IS 413 (Heitor Madruga)
 
@@ -14,3 +15,6 @@ dotnet run
 Run frontend:
 npm install
 npm run dev
+=======
+# Mission10_Madruga
+>>>>>>> f977e45532bb71e2ce33812ee837e69a34834604
